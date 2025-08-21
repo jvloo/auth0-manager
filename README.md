@@ -19,7 +19,7 @@ Auth0 Manager is a simple GUI tool for managing Auth0 users and organizations wi
 ## Features
 
 - **User Management**: Search, view, export, and manage users
-- **Organization Management**: View and manage organizations  
+- **Organization Management**: View and manage organizations
 - **Bulk Operations**: Process multiple items at once
 - **Search**: Wildcard, regex, and Lucene query support
 - **Export**: Save data as JSON or CSV
@@ -37,17 +37,20 @@ Auth0 Manager is a simple GUI tool for managing Auth0 users and organizations wi
 ### Installation
 
 1. Clone the repository:
+
 ```bash
 git clone https://github.com/yourusername/auth0-manager.git
 cd auth0-manager
 ```
 
 2. Install dependencies:
+
 ```bash
 pip install -r requirements.txt
 ```
 
 3. Run the application:
+
 ```bash
 python run.py
 ```
@@ -89,7 +92,7 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for de
 
 ## License
 
-This project is licensed under the MIT License - see [LICENSE.md](LICENSE.md) for details.
+This project is licensed under the MIT License - see [LICENSE](LICENSE) for details.
 
 ## Support
 
